@@ -1,0 +1,2010 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#004c38">
+<meta name="description" content="Suleman Sahibzada - Software Engineering Student, Software Developer and Game Developer.">
+
+<title>Suleman Sahibzada | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* =====================================
+   THEME
+===================================== */
+
+:root {
+    --green: #00543e;
+    --green-light: #08785b;
+    --green-dark: #003b2d;
+    --accent: #34d399;
+
+    --hero-text: #f4fff9;
+    --hero-muted: #c4dfd2;
+
+    --page-bg: #f8faf9;
+    --nav-bg: #ffffff;
+    --text: #171c19;
+    --muted: #65736b;
+    --card: #ffffff;
+    --border: #e2e9e4;
+
+    --max-width: 1200px;
+}
+
+html[data-theme="light"] {
+    --green: #e7f4ec;
+    --green-light: #d2eadc;
+    --green-dark: #c4e3d1;
+    --accent: #087d50;
+
+    --hero-text: #153b29;
+    --hero-muted: #3c6250;
+
+    --page-bg: #f8faf9;
+    --nav-bg: #ffffff;
+    --text: #171c19;
+    --muted: #65736b;
+    --card: #ffffff;
+    --border: #e2e9e4;
+}
+
+/* =====================================
+   GLOBAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    background: var(--page-bg);
+    color: var(--text);
+    line-height: 1.7;
+    transition: background .3s, color .3s;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+}
+
+.container {
+    width: min(1100px, calc(100% - 50px));
+    margin: auto;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--nav-bg);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 87px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -.8px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    transition: .2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icon-button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 19px;
+    color: var(--text);
+    padding: 8px;
+    transition: .2s;
+}
+
+.icon-button:hover {
+    color: var(--accent);
+    transform: scale(1.1);
+}
+
+.menu-button {
+    display: none;
+}
+
+/* Search */
+
+.search-box {
+    display: none;
+    position: absolute;
+    top: 87px;
+    right: 25px;
+    background: var(--nav-bg);
+    padding: 15px;
+    border: 1px solid var(--border);
+    box-shadow: 0 8px 25px rgba(0,0,0,.12);
+    width: min(350px, calc(100vw - 40px));
+}
+
+.search-box.open {
+    display: block;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    background: var(--page-bg);
+    color: var(--text);
+    outline: none;
+    border-radius: 5px;
+}
+
+/* =====================================
+   HERO / BIO
+===================================== */
+
+.hero {
+    min-height: 750px;
+    position: relative;
+    overflow: hidden;
+    background: var(--green);
+    color: var(--hero-text);
+    display: flex;
+    align-items: center;
+    padding: 90px 0;
+    isolation: isolate;
+}
+
+/* Abstract geometric background */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            150deg,
+            transparent 0 19%,
+            rgba(0,0,0,.12) 19% 36%,
+            transparent 36% 100%
+        ),
+        linear-gradient(
+            25deg,
+            rgba(20,140,100,.17) 0 24%,
+            transparent 24% 55%,
+            rgba(0,0,0,.09) 55% 75%,
+            transparent 75%
+        );
+
+    opacity: .9;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            155deg,
+            transparent 0 34%,
+            rgba(0,0,0,.10) 34% 52%,
+            transparent 52%
+        );
+
+    clip-path: polygon(
+        0 20%,
+        28% 8%,
+        65% 30%,
+        89% 12%,
+        100% 20%,
+        100% 100%,
+        0 100%
+    );
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 290px 1fr;
+    gap: 65px;
+    align-items: start;
+}
+
+/* =====================================
+   PROFILE
+===================================== */
+
+.profile {
+    text-align: center;
+    padding-top: 0;
+}
+
+.profile-image {
+    width: 185px;
+    height: 185px;
+    margin: 0 auto 17px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid rgba(255,255,255,.17);
+    background: linear-gradient(135deg, #08785b, #003b2d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-placeholder {
+    font-size: 58px;
+    font-weight: 800;
+    letter-spacing: -5px;
+    color: white;
+}
+
+.profile h2 {
+    font-size: 22px;
+    line-height: 1.3;
+    font-weight: 800;
+}
+
+.profile-role {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.profile-university {
+    margin-top: 4px;
+    font-size: 15px;
+    color: var(--hero-muted);
+}
+
+.profile-location {
+    font-size: 13px;
+    color: var(--hero-muted);
+    margin-top: 3px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 17px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    font-size: 23px;
+    color: var(--hero-text);
+    transition: .2s;
+}
+
+.social-links a:hover {
+    color: var(--accent);
+    transform: translateY(-4px);
+}
+
+/* =====================================
+   ABOUT
+===================================== */
+
+.about-content {
+    padding-top: 30px;
+}
+
+.about-content h1 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.about-content > p {
+    color: var(--hero-muted);
+    font-size: 17px;
+    line-height: 2;
+    margin-bottom: 24px;
+}
+
+.download-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(15,25,45,.75);
+    color: white;
+    padding: 11px 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,.17);
+    font-weight: 600;
+    font-size: 14px;
+    transition: .25s;
+}
+
+.download-button:hover {
+    background: var(--accent);
+    color: #063a27;
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   INTERESTS + EDUCATION
+===================================== */
+
+.hero-information {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 27px;
+}
+
+.hero-information h3 {
+    font-size: 22px;
+    margin-bottom: 13px;
+    font-weight: 800;
+}
+
+.hero-information ul {
+    padding-left: 22px;
+    color: var(--hero-muted);
+}
+
+.hero-information li {
+    padding-left: 5px;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.education-entry {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.education-entry i {
+    font-size: 21px;
+    margin-top: 3px;
+    color: var(--hero-muted);
+}
+
+.education-entry h4 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.education-entry p {
+    font-size: 14px;
+    color: var(--hero-muted);
+}
+
+/* =====================================
+   GENERAL SECTION DESIGN
+===================================== */
+
+.content-section {
+    padding: 85px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-label {
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+}
+
+.section-heading p {
+    color: var(--muted);
+    max-width: 650px;
+    margin-top: 12px;
+}
+
+/* =====================================
+   SKILLS
+===================================== */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 7px;
+    transition: .25s;
+}
+
+.skill-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+}
+
+.skill-card i {
+    color: var(--accent);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.skill-card h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+/* =====================================
+   EXPERIENCE
+===================================== */
+
+.experience-item {
+    padding: 28px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    margin-bottom: 18px;
+    border-radius: 5px;
+}
+
+.experience-item h3 {
+    font-size: 21px;
+    margin: 8px 0;
+}
+
+.experience-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.experience-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--accent);
+    font-size: 12px;
+    margin-top: 18px;
+    font-weight: 700;
+}
+
+/* =====================================
+   PROJECTS
+===================================== */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 30px;
+    border-radius: 7px;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.project-card.featured {
+    grid-column: 1 / -1;
+}
+
+.project-number {
+    font-size: 12px;
+    color: var(--accent);
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.project-card h3 {
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.project-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.project-tags span {
+    padding: 5px 10px;
+    border-radius: 3px;
+    background: rgba(34,197,94,.10);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.project-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 22px;
+    list-style: none;
+}
+
+.project-features li {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.project-features li::before {
+    content: "✓";
+    color: var(--accent);
+    margin-right: 8px;
+}
+
+/* =====================================
+   CERTIFICATIONS
+===================================== */
+
+.certificate {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.certificate h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.certificate p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.certificate-date {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* =====================================
+   ACHIEVEMENTS
+===================================== */
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.achievement {
+    padding: 25px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+.achievement i {
+    color: var(--accent);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.achievement h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.achievement p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =====================================
+   CONTACT
+===================================== */
+
+.contact-section {
+    padding: 90px 0;
+    background: var(--green-dark);
+    color: white;
+}
+
+html[data-theme="light"] .contact-section {
+    background: #e7f4ec;
+    color: #153b29;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-grid h2 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin: 15px 0;
+    letter-spacing: -2px;
+}
+
+.contact-grid > div:first-child p {
+    color: var(--hero-muted);
+    max-width: 450px;
+    font-size: 14px;
+}
+
+.contact-details {
+    border-top: 1px solid rgba(255,255,255,.2);
+}
+
+.contact-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(255,255,255,.2);
+    font-size: 13px;
+}
+
+.contact-row span:first-child {
+    opacity: .7;
+}
+
+.contact-row a {
+    color: var(--accent);
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: var(--page-bg);
+    padding: 25px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.footer-content strong {
+    color: var(--text);
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hero-grid {
+    animation: heroEnter .8s ease both;
+}
+
+@keyframes heroEnter {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media(max-width: 1050px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 240px 1fr;
+        gap: 40px;
+    }
+
+    .profile-image {
+        width: 160px;
+        height: 160px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 800px) {
+
+    .navbar {
+        min-height: 75px;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background: var(--nav-bg);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .profile {
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .about-content {
+        padding-top: 0;
+    }
+
+    .hero-information {
+        gap: 25px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 550px) {
+
+    .container {
+        width: calc(100% - 35px);
+    }
+
+    .hero-information {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid,
+    .projects-grid,
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card.featured {
+        grid-column: auto;
+    }
+
+    .project-features {
+        grid-template-columns: 1fr;
+    }
+
+    .certificate {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .contact-grid h2 {
+        font-size: 40px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =====================================
+     NAVIGATION
+===================================== -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            Suleman<span>.</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">Bio</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+
+            <button class="icon-button" id="searchToggle"
+                    aria-label="Search" title="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button class="icon-button" id="themeToggle"
+                    aria-label="Switch theme" title="Change theme">
+                <i class="fa-regular fa-moon" id="themeIcon"></i>
+            </button>
+
+            <button class="icon-button menu-button" id="menuToggle"
+                    aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+        <div class="search-box" id="searchBox">
+            <input type="search" id="searchInput"
+                   placeholder="Search this portfolio...">
+        </div>
+
+    </div>
+</header>
+
+
+<main>
+
+<!-- =====================================
+     HOME / ABOUT
+===================================== -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-grid">
+
+        <!-- PROFILE LEFT -->
+
+        <aside class="profile">
+
+            <div class="profile-image">
+
+                <!-- Replace with your own photograph:
+                <img src="profile.jpg" alt="Suleman Sahibzada">
+                -->
+
+                <div class="profile-placeholder">
+                    SS
+                </div>
+
+            </div>
+
+            <h2>Suleman Sahibzada</h2>
+
+            <div class="profile-role">
+                Software Engineering Student
+            </div>
+
+            <div class="profile-university">
+                COMSATS University Islamabad
+            </div>
+
+            <div class="profile-location">
+                Abbottabad Campus, Pakistan
+            </div>
+
+            <div class="social-links">
+
+                <a href="mailto:sk2389744@gmail.com"
+                   aria-label="Email">
+                    <i class="fa-solid fa-at"></i>
+                </a>
+
+                <a href="https://github.com/SulemanSahibzada"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/suleman-sahibzada-92681a/"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ABOUT RIGHT -->
+
+        <div class="about-content" id="about">
+
+            <h1>About Me</h1>
+
+            <p>
+                I am Suleman Sahibzada, a Software Engineering
+                undergraduate at COMSATS University Islamabad,
+                Abbottabad Campus, currently in my sixth semester.
+
+                My interests include software development,
+                artificial intelligence, and game development.
+                I enjoy exploring technologies, solving programming
+                challenges, and building practical applications.
+
+                I have experience working with programming languages,
+                mobile application development, databases, and
+                interactive game environments. I am also exploring
+                machine learning and Unity game development to
+                expand my technical skills.
+            </p>
+
+            <a href="mailto:sk2389744@gmail.com"
+               class="download-button">
+                <i class="fa-solid fa-envelope"></i>
+                Get in Touch
+            </a>
+
+
+            <!-- INTERESTS AND EDUCATION -->
+
+            <div class="hero-information">
+
+                <div>
+
+                    <h3>Interests</h3>
+
+                    <ul>
+                        <li>Software Development</li>
+                        <li>Artificial Intelligence</li>
+                        <li>Machine Learning</li>
+                        <li>Game Development</li>
+                        <li>Web Development</li>
+                        <li>Mobile Applications</li>
+                    </ul>
+
+                </div>
+
+
+                <div id="education">
+
+                    <h3>Education</h3>
+
+                    <div class="education-entry">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                        <div>
+                            <h4>BS Software Engineering</h4>
+                            <p>COMSATS University Islamabad</p>
+                            <p>Abbottabad Campus</p>
+                            <p>2024 – Expected 2028</p>
+                        </div>
+
+                    </div>
+
+                    <div class="education-entry">
+
+                        <i class="fa-solid fa-book-open"></i>
+
+                        <div>
+                            <h4>Current Academic Status</h4>
+                            <p>6th Semester</p>
+                            <p>Software Engineering</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     SKILLS
+===================================== -->
+
+<section class="content-section" id="skills">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <div class="section-label">Technical Background</div>
+
+            <h2>Skills & Technologies</h2>
+
+            <p>
+                Programming languages, frameworks, and technologies
+                I have explored through academic work and practical
+                development.
+            </p>
+
+        </div>
+
+
+        <div class="skills-grid">
+
+            <article class="skill-card reveal">
+                <i class="fa-solid fa-code"></i>
+                <h3>Programming Languages</h3>
+                <p>
+                    C, Java, Python, Dart, C# and JavaScript.
+                </p>
+            </article>
+
+            <article class="skill-card reveal">
+                <i class="fa-solid fa-globe"></i>
+                <h3>Web Development</h3>
+                <p>
+                    HTML, CSS, JavaScript and responsive web design.
+                </p>
+            </article>
+
+            <article class="skill-card reveal">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <h3>Mobile Development</h3>
+                <p>
+                    Flutter, Dart and mobile application development.
+                </p>
+            </article>
+
+            <article class="skill-card reveal">
+                <i class="fa-solid fa-gamepad"></i>
+                <h3>Game Development</h3>
+                <p>
+                    Unity, C#, gameplay mechanics and level design.
+                </p>
+            </article>
+
+            <article class="skill-card reveal">
+                <i class="fa-solid fa-database"></i>
+                <h3>Databases</h3>
+                <p>
+                    Firebase, Firestore, SQLite and database design.
+                </p>
+            </article>
+
+            <article class="skill-card reveal">
+                <i class="fa-brands fa-github"></i>
+                <h3>Development Tools</h3>
+                <p>
+                    Git, GitHub, Unity and software development tools.
+                </p>
+            </article>
+
+            <article class="skill-card reveal">
+                <i class="fa-solid fa-brain"></i>
+                <h3>Artificial Intelligence</h3>
+                <p>
+                    Machine learning fundamentals and Python-based
+                    predictive modelling.
+                </p>
+            </article>
+
+            <article class="skill-card reveal">
+                <i class="fa-solid fa-layer-group"></i>
+                <h3>Core Concepts</h3>
+                <p>
+                    Object-Oriented Programming, Data Structures,
+                    Algorithms and Problem Solving.
+                </p>
+            </article>
+
+            <article class="skill-card reveal">
+                <i class="fa-solid fa-palette"></i>
+                <h3>Design & Development</h3>
+                <p>
+                    UI development, interactive environments
+                    and application design.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     EXPERIENCE
+===================================== -->
+
+<section class="content-section" id="experience">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <div class="section-label">Professional Journey</div>
+
+            <h2>Experience</h2>
+
+            <p>
+                Practical experience gained through collaborative
+                development and university projects.
+            </p>
+
+        </div>
+
+
+        <article class="experience-item reveal">
+
+            <div class="section-label">
+                Game Development · Leadership
+            </div>
+
+            <h3>Game Development Project Lead</h3>
+
+            <p>
+                Skelthorn Studios
+            </p>
+
+            <p style="margin-top:12px;">
+                Leading a three-member development team working on
+                The Color Of Life, a Unity-based 3D puzzle-platformer.
+                Responsible for coordinating development tasks,
+                gameplay systems, project planning, and technical
+                documentation.
+            </p>
+
+            <div class="experience-meta">
+                <span>2026 – Present</span>
+                <span>Team Leadership</span>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     PROJECTS
+===================================== -->
+
+<section class="content-section" id="projects">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <div class="section-label">Selected Work</div>
+
+            <h2>Projects</h2>
+
+            <p>
+                A collection of academic and personal projects
+                reflecting my software development journey.
+            </p>
+
+        </div>
+
+
+        <div class="projects-grid">
+
+            <!-- COLOR OF LIFE -->
+
+            <article class="project-card featured reveal">
+
+                <div class="project-number">
+                    01 / FEATURED GAME PROJECT
+                </div>
+
+                <h3>The Color Of Life</h3>
+
+                <p>
+                    A psychological puzzle-platformer set in a
+                    mysterious, colorless world. Players explore
+                    abandoned environments, discover mysterious
+                    stones, unlock abilities, and solve environmental
+                    puzzles while gradually uncovering clues about
+                    a forgotten world.
+
+                    Developed as a team project under Skelthorn Studios.
+                </p>
+
+                <ul class="project-features">
+                    <li>Environmental storytelling</li>
+                    <li>Color-based gameplay mechanics</li>
+                    <li>Interactive environments</li>
+                    <li>Exploration and discovery</li>
+                    <li>Environmental puzzles</li>
+                    <li>2.5D visual presentation</li>
+                </ul>
+
+                <div class="project-tags">
+                    <span>Unity</span>
+                    <span>C#</span>
+                    <span>PC</span>
+                    <span>Game Development</span>
+                    <span>Team Project</span>
+                </div>
+
+                <p style="margin-top:20px;">
+                    <strong>Studio:</strong> Skelthorn Studios
+                </p>
+
+                <p>
+                    <a href="https://github.com/Ema-Umar/Skelthorn"
+                       target="_blank" rel="noopener noreferrer"
+                       style="color:var(--accent);">
+                        <i class="fa-brands fa-github"></i>
+                        View Project Repository
+                    </a>
+                </p>
+
+            </article>
+
+
+            <!-- SPECRIVAL -->
+
+            <article class="project-card reveal">
+
+                <div class="project-number">02 / MOBILE APPLICATION</div>
+
+                <h3>SpecRival</h3>
+
+                <p>
+                    A Flutter-based application for comparing and
+                    ranking device specifications. Integrated Firebase
+                    services for backend functionality and data
+                    management.
+                </p>
+
+                <div class="project-tags">
+                    <span>Flutter</span>
+                    <span>Dart</span>
+                    <span>Firebase</span>
+                </div>
+
+            </article>
+
+
+            <!-- AI VS HUMAN -->
+
+            <article class="project-card reveal">
+
+                <div class="project-number">03 / PROGRAMMING PROJECT</div>
+
+                <h3>AI vs Human</h3>
+
+                <p>
+                    A C programming project involving game logic
+                    and AI-based interaction between a human player
+                    and the computer.
+                </p>
+
+                <div class="project-tags">
+                    <span>C</span>
+                    <span>Programming</span>
+                    <span>Game Logic</span>
+                </div>
+
+            </article>
+
+
+            <!-- TASKMASTER -->
+
+            <article class="project-card reveal">
+
+                <div class="project-number">04 / MOBILE APPLICATION</div>
+
+                <h3>TaskMaster</h3>
+
+                <p>
+                    A Flutter-based task management application
+                    using SQLite to store, update, delete and
+                    organize tasks through CRUD functionality.
+                </p>
+
+                <div class="project-tags">
+                    <span>Flutter</span>
+                    <span>Dart</span>
+                    <span>SQLite</span>
+                </div>
+
+            </article>
+
+
+            <!-- TREE PROJECT -->
+
+            <article class="project-card reveal">
+
+                <div class="project-number">05 / DATA STRUCTURES</div>
+
+                <h3>Tree-Based Information Transfer</h3>
+
+                <p>
+                    An academic programming project implementing
+                    tree-based data structures for organizing
+                    information and structured data transfer.
+                </p>
+
+                <div class="project-tags">
+                    <span>Data Structures</span>
+                    <span>Programming</span>
+                    <span>Trees</span>
+                </div>
+
+            </article>
+
+
+            <!-- DATABASE -->
+
+            <article class="project-card reveal">
+
+                <div class="project-number">06 / DATABASE DESIGN</div>
+
+                <h3>E-commerce Database Design</h3>
+
+                <p>
+                    Designed a Firestore database structure
+                    covering customers, products and orders,
+                    using nested subcollections for organized
+                    data management.
+                </p>
+
+                <div class="project-tags">
+                    <span>Firebase</span>
+                    <span>Firestore</span>
+                    <span>Database Design</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CERTIFICATIONS
+===================================== -->
+
+<section class="content-section" id="certifications">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <div class="section-label">Continuous Learning</div>
+
+            <h2>Certifications</h2>
+
+            <p>
+                Professional courses and learning achievements
+                that have contributed to my technical development.
+            </p>
+
+        </div>
+
+
+        <div class="reveal">
+
+            <article class="certificate">
+
+                <div>
+                    <h3>Unity: Design & Develop a Tower Defense Game</h3>
+                    <p>
+                        EDUCBA / Coursera
+                    </p>
+                </div>
+
+                <span class="certificate-date">September 2026</span>
+
+            </article>
+
+
+            <article class="certificate">
+
+                <div>
+                    <h3>HTML, CSS, and JavaScript for Web Developers</h3>
+                    <p>
+                        Johns Hopkins University / Coursera
+                    </p>
+                </div>
+
+                <span class="certificate-date">September 2026</span>
+
+            </article>
+
+
+            <article class="certificate">
+
+                <div>
+                    <h3>Machine Learning Using Python</h3>
+                    <p>
+                        Simplilearn SkillUp
+                    </p>
+                </div>
+
+                <span class="certificate-date">Completed</span>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     ACHIEVEMENTS
+===================================== -->
+
+<section class="content-section" id="achievements">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <div class="section-label">Recognition</div>
+
+            <h2>Achievements</h2>
+
+            <p>
+                Academic, leadership and professional development
+                achievements.
+            </p>
+
+        </div>
+
+
+        <div class="achievement-grid">
+
+            <article class="achievement reveal">
+
+                <i class="fa-solid fa-award"></i>
+
+                <h3>Aspire Leaders Program</h3>
+
+                <p>
+                    Successfully completed Aspire Leaders Program,
+                    Cohort 4, 2026, through Aspire Institute.
+                </p>
+
+            </article>
+
+
+            <article class="achievement reveal">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h3>Global Program Recognition</h3>
+
+                <p>
+                    Recognized among 22,975 finalists from
+                    108,016 students accepted into Aspire Leaders
+                    Program Cohort 4.
+                </p>
+
+            </article>
+
+
+            <article class="achievement reveal">
+
+                <i class="fa-solid fa-people-group"></i>
+
+                <h3>Team Leadership</h3>
+
+                <p>
+                    Leading a three-member university game
+                    development team through Skelthorn Studios.
+                </p>
+
+            </article>
+
+
+            <article class="achievement reveal">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Project Development</h3>
+
+                <p>
+                    Experience building software, mobile
+                    applications, database projects and
+                    interactive game systems.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CONTACT
+===================================== -->
+
+<section class="contact-section" id="contact">
+
+    <div class="container contact-grid">
+
+        <div class="reveal">
+
+            <div class="section-label">
+                Get in Touch
+            </div>
+
+            <h2>Let's connect<br>and build something.</h2>
+
+            <p>
+                I am interested in connecting with developers,
+                professionals, researchers and people working
+                in software engineering, artificial intelligence,
+                and game development.
+            </p>
+
+        </div>
+
+
+        <div class="contact-details reveal">
+
+            <div class="contact-row">
+                <span>Name</span>
+                <strong>Suleman Sahibzada</strong>
+            </div>
+
+            <div class="contact-row">
+                <span>Email</span>
+                <a href="mailto:sk2389744@gmail.com">
+                    sk2389744@gmail.com
+                </a>
+            </div>
+
+            <div class="contact-row">
+                <span>Location</span>
+                <span>Abbottabad, Pakistan</span>
+            </div>
+
+            <div class="contact-row">
+                <span>LinkedIn</span>
+                <a href="https://www.linkedin.com/in/suleman-sahibzada-92681a/"
+                   target="_blank" rel="noopener noreferrer">
+                    View Profile ↗
+                </a>
+            </div>
+
+            <div class="contact-row">
+                <span>GitHub</span>
+                <a href="https://github.com/SulemanSahibzada"
+                   target="_blank" rel="noopener noreferrer">
+                    View Profile ↗
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+    <div class="container footer-content">
+
+        <strong>SULEMAN SAHIBZADA</strong>
+
+        <span>Software Engineering · Development</span>
+
+        <span>Abbottabad, Pakistan</span>
+
+        <span>© <span id="year"></span></span>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+<script>
+
+// =====================================
+// THEME TOGGLE
+// =====================================
+
+const themeToggle = document.getElementById("themeToggle");
+const themeIcon = document.getElementById("themeIcon");
+
+function setTheme(theme) {
+
+    document.documentElement.dataset.theme = theme;
+
+    const isDark = theme === "dark";
+
+    themeIcon.className = isDark
+        ? "fa-regular fa-moon"
+        : "fa-regular fa-sun";
+
+    document.querySelector('meta[name="theme-color"]')
+        .setAttribute(
+            "content",
+            isDark ? "#00543e" : "#e7f4ec"
+        );
+
+    try {
+        localStorage.setItem("suleman-theme", theme);
+    } catch(error) {
+        // Theme remains functional without storage.
+    }
+}
+
+themeToggle.addEventListener("click", () => {
+
+    const current =
+        document.documentElement.dataset.theme || "dark";
+
+    setTheme(current === "dark" ? "light" : "dark");
+
+});
+
+try {
+
+    const savedTheme = localStorage.getItem("suleman-theme");
+
+    setTheme(
+        savedTheme === "light" ? "light" : "dark"
+    );
+
+} catch(error) {
+
+    setTheme("dark");
+
+}
+
+
+// =====================================
+// MOBILE NAVIGATION
+// =====================================
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+
+    navLinks.classList.toggle("show");
+
+    const icon = menuToggle.querySelector("i");
+
+    icon.className = navLinks.classList.contains("show")
+        ? "fa-solid fa-xmark"
+        : "fa-solid fa-bars";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.classList.remove("show");
+
+        menuToggle.querySelector("i").className =
+            "fa-solid fa-bars";
+
+    });
+
+});
+
+
+// =====================================
+// SEARCH
+// =====================================
+
+const searchToggle = document.getElementById("searchToggle");
+const searchBox = document.getElementById("searchBox");
+const searchInput = document.getElementById("searchInput");
+
+searchToggle.addEventListener("click", () => {
+
+    searchBox.classList.toggle("open");
+
+    if(searchBox.classList.contains("open")) {
+        searchInput.focus();
+    }
+
+});
+
+searchInput.addEventListener("keydown", event => {
+
+    if(event.key === "Enter") {
+
+        const query = searchInput.value.trim();
+
+        if(query) {
+
+            const sections = document.querySelectorAll(
+                "main section"
+            );
+
+            const match = [...sections].find(section =>
+                section.innerText.toLowerCase().includes(
+                    query.toLowerCase()
+                )
+            );
+
+            if(match) {
+                match.scrollIntoView({
+                    behavior: "smooth"
+                });
+            }
+
+        }
+
+    }
+
+    if(event.key === "Escape") {
+        searchBox.classList.remove("open");
+    }
+
+});
+
+
+// =====================================
+// SCROLL REVEAL
+// =====================================
+
+const revealElements =
+    document.querySelectorAll(".reveal");
+
+const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+).matches;
+
+if(prefersReducedMotion) {
+
+    revealElements.forEach(element => {
+        element.classList.add("visible");
+    });
+
+} else {
+
+    const observer = new IntersectionObserver(
+        (entries, observer) => {
+
+            entries.forEach(entry => {
+
+                if(entry.isIntersecting) {
+
+                    entry.target.classList.add("visible");
+
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.12
+        }
+    );
+
+    revealElements.forEach(element => {
+        observer.observe(element);
+    });
+
+}
+
+
+// =====================================
+// ACTIVE NAVIGATION
+// =====================================
+
+const pageSections = document.querySelectorAll(
+    "main section[id], #about"
+);
+
+const navigationLinks =
+    document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll", () => {
+
+    let current = "";
+
+    document.querySelectorAll(
+        "main section[id]"
+    ).forEach(section => {
+
+        if(window.scrollY >= section.offsetTop - 150) {
+            current = section.getAttribute("id");
+        }
+
+    });
+
+    navigationLinks.forEach(link => {
+
+        link.classList.remove("active");
+
+        if(link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+
+    });
+
+});
+
+
+// =====================================
+// FOOTER YEAR
+// =====================================
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
